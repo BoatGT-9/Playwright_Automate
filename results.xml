@@ -1,0 +1,104 @@
+<testsuites id="" name="" tests="10" failures="0" skipped="0" errors="0" time="131.80865">
+<testsuite name="bin.spec.ts" timestamp="2025-10-08T08:03:12.547Z" hostname="chromium" tests="2" failures="0" skipped="0" time="12.301" errors="0">
+<testcase name="has title" classname="bin.spec.ts" time="4.781">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/bin-has-title-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|test-results/bin-has-title-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="get started link" classname="bin.spec.ts" time="7.52">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/bin-get-started-link-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|test-results/bin-get-started-link-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="booking.spec.ts" timestamp="2025-10-08T08:03:12.547Z" hostname="chromium" tests="2" failures="0" skipped="0" time="35.389" errors="0">
+<testcase name="Booking › Create Booking lounge International" classname="booking.spec.ts" time="18.231">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/booking-Booking-Create-Booking-lounge-International-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|test-results/booking-Booking-Create-Booking-lounge-International-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Booking › Create Booking lounge Domestic" classname="booking.spec.ts" time="17.158">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/booking-Booking-Create-Booking-lounge-Domestic-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|test-results/booking-Booking-Create-Booking-lounge-Domestic-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="login.spec.ts" timestamp="2025-10-08T08:03:12.547Z" hostname="chromium" tests="1" failures="0" skipped="0" time="6.217" errors="0">
+<testcase name="Login Tests › Valid Login Test" classname="login.spec.ts" time="6.217">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/login-Login-Tests-Valid-Login-Test-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|test-results/login-Login-Tests-Valid-Login-Test-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="bin.spec.ts" timestamp="2025-10-08T08:03:12.547Z" hostname="edge" tests="2" failures="0" skipped="0" time="10.257" errors="0">
+<testcase name="has title" classname="bin.spec.ts" time="3.766">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/bin-has-title-edge/test-finished-1.png]]
+
+[[ATTACHMENT|test-results/bin-has-title-edge/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="get started link" classname="bin.spec.ts" time="6.491">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/bin-get-started-link-edge/test-finished-1.png]]
+
+[[ATTACHMENT|test-results/bin-get-started-link-edge/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="booking.spec.ts" timestamp="2025-10-08T08:03:12.547Z" hostname="edge" tests="2" failures="0" skipped="0" time="33.388" errors="0">
+<testcase name="Booking › Create Booking lounge International" classname="booking.spec.ts" time="16.609">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/booking-Booking-Create-Booking-lounge-International-edge/test-finished-1.png]]
+
+[[ATTACHMENT|test-results/booking-Booking-Create-Booking-lounge-International-edge/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Booking › Create Booking lounge Domestic" classname="booking.spec.ts" time="16.779">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/booking-Booking-Create-Booking-lounge-Domestic-edge/test-finished-1.png]]
+
+[[ATTACHMENT|test-results/booking-Booking-Create-Booking-lounge-Domestic-edge/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="login.spec.ts" timestamp="2025-10-08T08:03:12.547Z" hostname="edge" tests="1" failures="0" skipped="0" time="8.981" errors="0">
+<testcase name="Login Tests › Valid Login Test" classname="login.spec.ts" time="8.981">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results/login-Login-Tests-Valid-Login-Test-edge/test-finished-1.png]]
+
+[[ATTACHMENT|test-results/login-Login-Tests-Valid-Login-Test-edge/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

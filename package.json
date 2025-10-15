@@ -1,0 +1,21 @@
+{
+  "name": "automate-with-playwright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "report": "npx playwright show-report",
+    "test:all": "npx playwright test && npx playwright show-report",
+    "test:record": "npx playwright test --config=playwright.config.ts ",
+    "clean": "rm -rf test-results test-videos results.xml playwright-report"
+  },
+  "keywords": [],
+  "author": "Surapong Keaynin",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.7.0"
+  }
+}
